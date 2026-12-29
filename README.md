@@ -45,7 +45,7 @@ React  •  Laravel  •  GitHub Actions  •  Cloud (AWS/Azure)  •  Unix/Linu
 ---
 
 ## 📄 Mon CV  
-[🔗 Télécharger mon CV – version française](./CV_BabacarToure_AI_Engineer.pdf)
+[🔗 Télécharger mon CV – version française](./CV_BabacarToure_AI_Engineer_2026.pdf)
 
 ---
 
